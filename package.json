@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "hono": "4.13.23",
-    "music-metadata": "13.0.1",
+    "music-metadata": "13.0.5",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
